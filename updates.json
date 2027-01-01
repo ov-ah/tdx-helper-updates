@@ -111,6 +111,16 @@
               "strict_min_version": "142.0"
             }
           }
+        },
+        {
+          "version": "3.1.2",
+          "update_link": "https://ov-ah.github.io/tdx-helper-updates/tdx-helper-3.1.2.xpi",
+          "update_hash": "sha256:9c404f935fe0df06f3d013b5f6ec9d929ba986101464421102f0ee3c69338360",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
         }
       ]
     }
